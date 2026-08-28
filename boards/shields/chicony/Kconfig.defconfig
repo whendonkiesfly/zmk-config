@@ -1,0 +1,6 @@
+if SHIELD_CHICONY
+
+config ZMK_KEYBOARD_NAME
+    default "chicony"
+
+endif # SHIELD_CHICONY
