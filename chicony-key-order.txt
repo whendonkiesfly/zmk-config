@@ -1,0 +1,101 @@
+001. n0 insert: B17/A19 -> row 9, column 7
+002. n1: B17/A16 -> row 9, column 4
+003. n2: B17/A17 -> row 9, column 5
+004. n3: B17/A18 -> row 9, column 6
+005. n4: B18/A16 -> row 10, column 4
+006. n5: B18/A17 -> row 10, column 5
+007. n6: B18/A18 -> row 10, column 6
+008. n7: B19/A16 -> row 11, column 4
+009. n8: B19/A17 -> row 11, column 5
+010. n9: B19/A18 -> row 11, column 6
+011. nEnter: B10/A12 -> row 4, column 0
+012. NDel .: B18/A19 -> row 10, column 7
+013. n+: B19/A19 -> row 11, column 7
+014. n-: B20/A19 -> row 12, column 7
+015. n*: B20/A18 -> row 12, column 6
+016. n/: B12/A16 -> row 6, column 4
+017. numLock: B20/A17 -> row 12, column 5
+018. up: B11/A14 -> row 5, column 2
+019. left: B10/A15 -> row 4, column 3
+020. right: B11/A15 -> row 5, column 3
+021. down: B10/A16 -> row 4, column 4
+022. PageDown: B10/A17 -> row 4, column 5
+023. end: B10/A14 -> row 4, column 2
+024. delete: B11/A16 -> row 5, column 4
+025. insert: B11/A18 -> row 5, column 6
+026. home: B12/A18 -> row 6, column 6
+027. page up: B12/A19 -> row 6, column 7
+028. pause: B10/A19 -> row 4, column 7
+029. scroll lock: B20/A16 -> row 12, column 4
+030. print screen: B11/A17 -> row 5, column 5
+031. f1: B4/A12 -> row 1, column 0
+032. f2: B3/A12 -> row 0, column 0
+033. f3: B14/A12 -> row 8, column 0
+034. f4: B13/A12 -> row 7, column 0
+035. f5: B5/A13 -> row 2, column 1
+036. f6: B4/A13 -> row 1, column 1
+037. f7: B3/A13 -> row 0, column 1
+038. f8: B14/A13 -> row 8, column 1
+039. f9: B13/A13 -> row 7, column 1
+040. f10: B3/A14 -> row 0, column 2
+041. f11: B14/A14 -> row 8, column 2
+042. f12: B13/A14 -> row 7, column 2
+043. Esc: B5/A12 -> row 2, column 0
+044. ~: B6/A16 -> row 3, column 4
+045. 1: B20/A12 -> row 12, column 0
+046. 2: B19/A12 -> row 11, column 0
+047. 3: B18/A12 -> row 10, column 0
+048. 4: B17/A12 -> row 9, column 0
+049. 5: B6/A12 -> row 3, column 0
+050. 6: B5/A16 -> row 2, column 4
+051. 7: B4/A16 -> row 1, column 4
+052. 8: B3/A16 -> row 0, column 4
+053. 9: B14/A16 -> row 8, column 4
+054. 0: B13/A16 -> row 7, column 4
+055. -: B4/A15 -> row 1, column 3
+056. =: B3/A15 -> row 0, column 3
+057. /: B14/A15 -> row 8, column 3
+058. backspace: B13/A15 -> row 7, column 3
+059. big enter: B12/A13 -> row 6, column 1
+060. tab: B6/A17 -> row 3, column 5
+061. caps lock: B6/A18 -> row 3, column 6
+062. left shift: B12/A17 -> row 6, column 5
+063. right shift: B12/A14 -> row 6, column 2
+064. left ctrl: B11/A12 -> row 5, column 0
+065. left alt: B10/A13 -> row 4, column 1
+066. right alt: B10/A18 -> row 4, column 6
+067. right ctrl: B11/A19 -> row 5, column 7
+068. space: B5/A15 -> row 2, column 3
+069. a: B20/A14 -> row 12, column 2
+070. b: B6/A15 -> row 3, column 3
+071. c: B18/A15 -> row 10, column 3
+072. d: B18/A14 -> row 10, column 2
+073. e: B18/A13 -> row 10, column 1
+074. f: B17/A14 -> row 9, column 2
+075. g: B6/A14 -> row 3, column 2
+076. h: B5/A18 -> row 2, column 6
+077. i: B3/A17 -> row 0, column 5
+078. j: B4/A18 -> row 1, column 6
+079. k: B3/A18 -> row 0, column 6
+080. l: B14/A18 -> row 8, column 6
+081. m: B4/A19 -> row 1, column 7
+082. n: B5/A19 -> row 2, column 7
+083. o: B14/A17 -> row 8, column 5
+084. p: B13/A17 -> row 7, column 5
+085. q: B20/A13 -> row 12, column 1
+086. r: B17/A13 -> row 9, column 1
+087. s: B19/A14 -> row 11, column 2
+088. t: B6/A13 -> row 3, column 1
+089. u: B4/A17 -> row 1, column 5
+090. v: B17/A15 -> row 9, column 3
+091. w: B19/A13 -> row 11, column 1
+092. x: B19/A15 -> row 11, column 3
+093. y: B5/A17 -> row 2, column 5
+094. z: B20/A15 -> row 12, column 3
+095. {: B4/A14 -> row 1, column 2
+096. }: B5/A14 -> row 2, column 2
+097. ;: B13/A18 -> row 7, column 6
+098. quote: B12/A12 -> row 6, column 0
+099. ?\: B13/A19 -> row 7, column 7
+100. , <: B14/A19 -> row 8, column 7
+101. . >: B3/A19 -> row 0, column 7

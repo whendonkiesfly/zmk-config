@@ -1,23 +1,15 @@
-// See https://zmk.dev/docs/development/hardware-integration/physical-layouts
-// for how to configure this.
+// Physical layout metadata for the Chicony keyboard.
+// The matrix transform and kscan are defined in chicony.overlay.
+// Key geometry is intentionally omitted until physical key positions are measured.
+// This keeps the firmware matrix mapping separate from ZMK Studio's visual layout.
 
 #include <physical_layouts.dtsi>
 
 / {
     default_layout: default_layout {
         compatible = "zmk,physical-layout";
-        display-name = "Default Layout";
+        display-name = "Chicony";
         transform = <&default_transform>;
         kscan = <&kscan>;
-
-        // Edit this to define the positions and sizes of the keys, or remove it
-        // if your keyboard will not support ZMK Studio.
-        // https://zmk.dev/docs/development/hardware-integration/physical-layouts#optional-keys-property
-        keys  //                     w   h    x    y     rot    rx    ry
-            = <&key_physical_attrs 100 100    0    0       0     0     0>
-            , <&key_physical_attrs 100 100  100    0       0     0     0>
-            , <&key_physical_attrs 100 100    0  100       0     0     0>
-            , <&key_physical_attrs 100 100  100  100       0     0     0>
-            ;
     };
 };
