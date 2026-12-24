@@ -1,19 +1,129 @@
-// This file was generated from a template. Edit it to match your keyboard.
-// See https://zmk.dev/docs/development/hardware-integration/new-shield for more instructions.
-
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 
 / {
-    // Define a default keymap here.
-    // See https://zmk.dev/docs/development/hardware-integration/new-shield#default-keymap.
     keymap {
         compatible = "zmk,keymap";
 
         default_layer {
+            // Binding order must match the 101 entries in chicony.overlay.
+            // 001-010: numeric keypad digits
             bindings = <
-                &kp A &kp B
-                &kp C &kp D
+                &kp KP_N0       // 001. n0 insert
+                &kp KP_N1       // 002. n1
+                &kp KP_N2       // 003. n2
+                &kp KP_N3       // 004. n3
+                &kp KP_N4       // 005. n4
+                &kp KP_N5       // 006. n5
+                &kp KP_N6       // 007. n6
+                &kp KP_N7       // 008. n7
+                &kp KP_N8       // 009. n8
+                &kp KP_N9       // 010. n9
+
+                // 011-020: keypad and navigation
+                &kp KP_ENTER    // 011. keypad enter
+                &kp KP_DOT      // 012. keypad decimal/delete
+                &kp KP_PLUS     // 013. keypad +
+                &kp KP_MINUS    // 014. keypad -
+                &kp KP_MULTIPLY // 015. keypad *
+                &kp KP_DIVIDE   // 016. keypad /
+                &kp KP_NUMLOCK  // 017. num lock
+                &kp UP          // 018. up
+                &kp LEFT        // 019. left
+                &kp RIGHT       // 020. right
+
+                // 021-030: navigation and system keys
+                &kp DOWN        // 021. down
+                &kp PG_DN       // 022. page down
+                &kp END         // 023. end
+                &kp DEL         // 024. delete
+                &kp INS         // 025. insert
+                &kp HOME        // 026. home
+                &kp PG_UP       // 027. page up
+                &kp PAUSE_BREAK // 028. pause
+                &kp SCROLLLOCK  // 029. scroll lock
+                &kp PRINTSCREEN // 030. print screen
+
+                // 031-043: function row and escape
+                &kp F1          // 031. f1
+                &kp F2          // 032. f2
+                &kp F3          // 033. f3
+                &kp F4          // 034. f4
+                &kp F5          // 035. f5
+                &kp F6          // 036. f6
+                &kp F7          // 037. f7
+                &kp F8          // 038. f8
+                &kp F9          // 039. f9
+                &kp F10         // 040. f10
+                &kp F11         // 041. f11
+                &kp F12         // 042. f12
+                &kp ESC         // 043. escape
+
+                // 044-058: number row and punctuation
+                &kp GRAVE       // 044. grave/tilde
+                &kp N1          // 045. 1
+                &kp N2          // 046. 2
+                &kp N3          // 047. 3
+                &kp N4          // 048. 4
+                &kp N5          // 049. 5
+                &kp N6          // 050. 6
+                &kp N7          // 051. 7
+                &kp N8          // 052. 8
+                &kp N9          // 053. 9
+                &kp N0          // 054. 0
+                &kp MINUS       // 055. -
+                &kp EQUAL       // 056. =
+                &kp SLASH       // 057. /
+                &kp BSPC        // 058. backspace
+
+                // 059-068: modifiers and large keys
+                &kp RET         // 059. big enter
+                &kp TAB         // 060. tab
+                &kp CAPS        // 061. caps lock
+                &kp LSHFT       // 062. left shift
+                &kp RSHFT       // 063. right shift
+                &kp LCTRL       // 064. left ctrl
+                &kp LALT        // 065. left alt
+                &kp RALT        // 066. right alt
+                &kp RCTRL       // 067. right ctrl
+                &kp SPACE       // 068. space
+
+                // 069-094: alphabet
+                &kp A           // 069. a
+                &kp B           // 070. b
+                &kp C           // 071. c
+                &kp D           // 072. d
+                &kp E           // 073. e
+                &kp F           // 074. f
+                &kp G           // 075. g
+                &kp H           // 076. h
+                &kp I           // 077. i
+                &kp J           // 078. j
+                &kp K           // 079. k
+                &kp L           // 080. l
+                &kp M           // 081. m
+                &kp N           // 082. n
+                &kp O           // 083. o
+                &kp P           // 084. p
+                &kp Q           // 085. q
+                &kp R           // 086. r
+                &kp S           // 087. s
+                &kp T           // 088. t
+                &kp U           // 089. u
+                &kp V           // 090. v
+                &kp W           // 091. w
+                &kp X           // 092. x
+                &kp Y           // 093. y
+                &kp Z           // 094. z
+
+                // 095-101: remaining punctuation
+                &kp LBKT        // 095. [
+                &kp RBKT        // 096. ]
+                &kp SEMI        // 097. ;
+                &kp SQT         // 098. '
+                &kp BSLH        // 099. backslash
+                &kp COMMA       // 100. ,
+                &kp DOT         // 101. .
             >;
         };
     };
