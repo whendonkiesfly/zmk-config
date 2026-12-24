@@ -46,15 +46,9 @@
     };
 };
 
-&usbd {
-    cdc_acm_uart: cdc_acm_uart {
-        compatible = "zephyr,cdc-acm-uart";
-    };
-};
 
 / {
     chosen {
-        zephyr,console = &cdc_acm_uart;
         zmk,kscan = &kscan;
         zmk,matrix-transform = &default_transform;
         zmk,physical-layout = &default_layout;
@@ -66,14 +60,14 @@
         wakeup-source;
 
         // 74HC595 Q0-Q7 map to A12-A19, in that order.
-        col-gpios = <&shifter 0 GPIO_ACTIVE_LOW>,
-                    <&shifter 1 GPIO_ACTIVE_LOW>,
-                    <&shifter 2 GPIO_ACTIVE_LOW>,
-                    <&shifter 3 GPIO_ACTIVE_LOW>,
-                    <&shifter 4 GPIO_ACTIVE_LOW>,
-                    <&shifter 5 GPIO_ACTIVE_LOW>,
-                    <&shifter 6 GPIO_ACTIVE_LOW>,
-                    <&shifter 7 GPIO_ACTIVE_LOW>;
+        col-gpios = <&shifter 0 GPIO_ACTIVE_HIGH>,
+                    <&shifter 1 GPIO_ACTIVE_HIGH>,
+                    <&shifter 2 GPIO_ACTIVE_HIGH>,
+                    <&shifter 3 GPIO_ACTIVE_HIGH>,
+                    <&shifter 4 GPIO_ACTIVE_HIGH>,
+                    <&shifter 5 GPIO_ACTIVE_HIGH>,
+                    <&shifter 6 GPIO_ACTIVE_HIGH>,
+                    <&shifter 7 GPIO_ACTIVE_HIGH>;
 
         // Direct nice!nano row inputs: B3, B4, B5, B6, B10, B11, B12,
         // B13, B14, B17, B18, B19, B20.
