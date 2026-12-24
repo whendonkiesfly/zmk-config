@@ -5,7 +5,6 @@
 
 #include <dt-bindings/zmk/matrix_transform.h>
 #include <dt-bindings/pinctrl/nrf-pinctrl.h>
-#include <dt-bindings/zmk/hid_indicators.h>
 #include "chicony-layouts.dtsi"
 
 &pinctrl {
@@ -38,6 +37,8 @@
 
 / {
     chosen {
+        zmk,kscan = &kscan;
+        zmk,matrix-transform = &default_transform;
         zmk,physical-layout = &default_layout;
     };
 
@@ -101,15 +102,7 @@
         num_lock_led: num_lock_led { gpios = <&pro_micro 1 GPIO_ACTIVE_HIGH>; }; // D1
     };
 
-    indicators {
-        compatible = "zmk,indicator-leds";
-        caps_lock_indicator: caps_lock {
-            indicator = <HID_INDICATOR_CAPS_LOCK>;
-            leds = <&caps_lock_led>;
-        };
-        num_lock_indicator: num_lock {
-            indicator = <HID_INDICATOR_NUM_LOCK>;
-            leds = <&num_lock_led>;
-        };
-    };
+    // v0.3 has HID indicator-state reception, but not the newer
+    // zmk,indicator-leds driver. These GPIO LED definitions are kept
+    // for the wiring plan; they will not be driven automatically yet.
 };
