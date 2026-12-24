@@ -15,12 +15,23 @@
                     <NRF_PSEL(SPIM_MOSI, 0, 11)>;
         };
     };
+
+    chicony_spi1_sleep: chicony_spi1_sleep {
+        group1 {
+            // Put the same SPI pins into low-power mode when asleep.
+            psels = <NRF_PSEL(SPIM_SCK, 0, 24)>,
+                    <NRF_PSEL(SPIM_MOSI, 0, 11)>;
+            low-power-enable;
+        };
+    };
 };
 
 &pro_micro_spi {
     status = "okay";
     pinctrl-0 = <&chicony_spi1_default>;
-    pinctrl-names = "default";
+    pinctrl-1 = <&chicony_spi1_sleep>;
+    pinctrl-names = "default", "sleep";
+
     // D6 = P1.00 drives the 74HC595 latch and acts as active-low SPI CS.
     cs-gpios = <&pro_micro 6 GPIO_ACTIVE_LOW>;
 
