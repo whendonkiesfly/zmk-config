@@ -107,15 +107,17 @@
         >;
     };
 
-    &gpio0 {
-        caps_lock_test {
-            gpio-hog;
-            gpios = <8 GPIO_ACTIVE_HIGH>;
-            output-high;
-        };
-    };
 
     // v0.3 has HID indicator-state reception, but not the newer
     // zmk,indicator-leds driver. These GPIO LED definitions are kept
     // for the wiring plan; they will not be driven automatically yet.
+};
+
+
+&gpio0 {
+    caps_lock_test {
+        gpio-hog;
+        gpios = <8 GPIO_ACTIVE_HIGH>;
+        output-high;
+    };
 };
