@@ -107,17 +107,14 @@
         >;
     };
 
+    leds {
+        compatible = "gpio-leds";
+        // LEDs are assumed active-high, with a suitable series resistor.
+        caps_lock_led: caps_lock_led { gpios = <&pro_micro 0 GPIO_ACTIVE_HIGH>; }; // D0
+        num_lock_led: num_lock_led { gpios = <&pro_micro 1 GPIO_ACTIVE_HIGH>; }; // D1
+    };
 
     // v0.3 has HID indicator-state reception, but not the newer
     // zmk,indicator-leds driver. These GPIO LED definitions are kept
     // for the wiring plan; they will not be driven automatically yet.
-};
-
-
-&gpio0 {
-    caps_lock_test {
-        gpio-hog;
-        gpios = <6 GPIO_ACTIVE_HIGH>;
-        output-high;
-    };
 };
