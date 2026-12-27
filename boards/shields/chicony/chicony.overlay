@@ -117,7 +117,7 @@
 &gpio0 {
     caps_lock_test {
         gpio-hog;
-        gpios = <8 GPIO_ACTIVE_HIGH>;
+        gpios = <6 GPIO_ACTIVE_HIGH>;
         output-high;
     };
 };
